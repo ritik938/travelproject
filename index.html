@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust Travel | Explore the World</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">Wander<span>lust</span></a>
+                
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#auth-section">Account</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <div class="search-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <a href="#auth-section" class="btn">Sign In</a>
+                    <div class="mobile-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Discover The World With Us</h1>
+                <p>Experience unforgettable journeys to the most beautiful places on earth with our expert travel guides and premium services.</p>
+                <div class="hero-btns">
+                    <a href="#destinations" class="btn">Explore Destinations</a>
+                    <a href="#auth-section" class="btn btn-outline">Create Account</a>
+                </div>
+                
+                <!-- Search Form -->
+                <div class="search-form">
+                    <div class="form-group">
+                        <label for="destination">Destination</label>
+                        <input type="text" id="destination" placeholder="Where to?">
+                    </div>
+                    <div class="form-group">
+                        <label for="check-in">Check In</label>
+                        <input type="date" id="check-in">
+                    </div>
+                    <div class="form-group">
+                        <label for="check-out">Check Out</label>
+                        <input type="date" id="check-out">
+                    </div>
+                    <div class="form-group">
+                        <label for="travelers">Travelers</label>
+                        <select id="travelers">
+                            <option value="1">1 Traveler</option>
+                            <option value="2">2 Travelers</option>
+                            <option value="3">3 Travelers</option>
+                            <option value="4">4 Travelers</option>
+                            <option value="5+">5+ Travelers</option>
+                        </select>
+                    </div>
+                    <button class="btn search-btn">Search</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations">
+        <div class="container">
+            <div class="section-title">
+                <h2>Popular Destinations</h2>
+                <p>Explore our handpicked selection of breathtaking destinations around the world.</p>
+            </div>
+            
+            <div class="destinations-grid">
+                <!-- Destination 1 -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Bali, Indonesia">
+                    </div>
+                    <div class="card-content">
+                        <h3>Bali, Indonesia</h3>
+                        <p>Experience the perfect blend of beautiful beaches, vibrant culture, and spiritual tranquility.</p>
+                        <div class="price">From $1,299</div>
+                    </div>
+                </div>
+                
+                <!-- Destination 2 -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Santorini, Greece">
+                    </div>
+                    <div class="card-content">
+                        <h3>Santorini, Greece</h3>
+                        <p>Marvel at the stunning white-washed buildings and breathtaking sunsets over the Aegean Sea.</p>
+                        <div class="price">From $1,599</div>
+                    </div>
+                </div>
+                
+                <!-- Destination 3 -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1562602833-1d81b6d1fa6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Kyoto, Japan">
+                    </div>
+                    <div class="card-content">
+                        <h3>Kyoto, Japan</h3>
+                        <p>Discover ancient temples, traditional gardens, and the beautiful cherry blossom season.</p>
+                        <div class="price">From $1,899</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>We offer comprehensive travel services to make your journey seamless and memorable.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Custom Itineraries</h3>
+                    <p>Personalized travel plans tailored to your preferences and interests.</p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hotel"></i>
+                    </div>
+                    <h3>Luxury Accommodation</h3>
+                    <p>Stay at carefully selected hotels and resorts for maximum comfort.</p>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Flight Booking</h3>
+                    <p>We handle all your flight arrangements with the best airlines.</p>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>Travel Insurance</h3>
+                    <p>Comprehensive coverage for peace of mind during your travels.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Travelers Say</h2>
+                <p>Read about the experiences of our satisfied customers from around the world.</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Our trip to Bali was absolutely incredible! Wanderlust Travel planned everything perfectly, from accommodations to activities. We couldn't have asked for a better experience."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Johnson">
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Bali Explorer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "The attention to detail in planning our European tour was exceptional. Every hotel, tour, and transfer was perfectly arranged. We'll definitely use Wanderlust again!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael Chen">
+                        </div>
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <p>European Adventure</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "As a solo traveler, I was nervous about my trip to Japan. Wanderlust made me feel safe and supported throughout the entire journey. Highly recommended!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emily Rodriguez">
+                        </div>
+                        <div class="author-info">
+                            <h4>Emily Rodriguez</h4>
+                            <p>Japan Cultural Tour</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Auth Section -->
+    <section id="auth-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Join Our Travel Community</h2>
+                <p>Create an account to unlock exclusive deals and personalized travel experiences.</p>
+            </div>
+            
+            <div class="auth-container">
+                <div class="auth-image">
+                    <div class="auth-image-content">
+                        <h2>Start Your Journey With Us</h2>
+                        <p>Create an account to unlock exclusive deals, save your favorite destinations, and get personalized travel recommendations.</p>
+                    </div>
+                </div>
+                
+                <div class="auth-form-container">
+                    <div class="auth-form">
+                        <!-- Hidden radio buttons for CSS-only tab switching -->
+                        <input type="radio" name="auth-tab" id="signin-tab" class="auth-tab-input" checked>
+                        <input type="radio" name="auth-tab" id="signup-tab" class="auth-tab-input">
+                        
+                        <div class="auth-page-toggle">
+                            <label for="signin-tab" class="auth-tab">Sign In</label>
+                            <label for="signup-tab" class="auth-tab">Sign Up</label>
+                        </div>
+                        
+                        <div class="auth-forms">
+                            <!-- Sign In Form -->
+                            <div class="auth-form-content" id="signin-form">
+                                <h2>Welcome Back</h2>
+                                <p>Sign in to access your account</p>
+                                
+                                <form>
+                                    <div class="form-group">
+                                        <label for="signin-email">Email Address</label>
+                                        <input type="email" id="signin-email" placeholder="Enter your email" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="signin-password">Password</label>
+                                        <input type="password" id="signin-password" placeholder="Enter your password" required>
+                                    </div>
+                                    
+                                    <div class="form-options">
+                                        <div class="remember-me">
+                                            <input type="checkbox" id="remember">
+                                            <label for="remember">Remember me</label>
+                                        </div>
+                                        <a href="#" class="forgot-password">Forgot password?</a>
+                                    </div>
+                                    
+                                    <button type="submit" class="auth-btn">Sign In</button>
+                                </form>
+                                
+                                <div class="auth-divider">
+                                    <span>Or sign in with</span>
+                                </div>
+                                
+                                <div class="social-auth">
+                                    <button class="social-btn">
+                                        <i class="fab fa-google"></i>
+                                        <span>Google</span>
+                                    </button>
+                                    <button class="social-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                        <span>Facebook</span>
+                                    </button>
+                                </div>
+                                
+                                <div class="auth-redirect">
+                                    <p>Don't have an account? <label for="signup-tab" class="switch-to-signup">Sign Up</label></p>
+                                </div>
+                            </div>
+                            
+                            <!-- Sign Up Form -->
+                            <div class="auth-form-content" id="signup-form">
+                                <h2>Create Account</h2>
+                                <p>Join our community of travelers</p>
+                                
+                                <form>
+                                    <div class="form-group">
+                                        <label for="signup-fullname">Full Name</label>
+                                        <input type="text" id="signup-fullname" placeholder="Enter your full name" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="signup-email">Email Address</label>
+                                        <input type="email" id="signup-email" placeholder="Enter your email" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="signup-password">Password</label>
+                                        <input type="password" id="signup-password" placeholder="Create a password" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="signup-confirm-password">Confirm Password</label>
+                                        <input type="password" id="signup-confirm-password" placeholder="Confirm your password" required>
+                                    </div>
+                                    
+                                    <div class="form-options">
+                                        <div class="remember-me">
+                                            <input type="checkbox" id="terms">
+                                            <label for="terms">I agree to the <a href="#">Terms & Conditions</a></label>
+                                        </div>
+                                    </div>
+                                    
+                                    <button type="submit" class="auth-btn">Create Account</button>
+                                </form>
+                                
+                                <div class="auth-divider">
+                                    <span>Or sign up with</span>
+                                </div>
+                                
+                                <div class="social-auth">
+                                    <button class="social-btn">
+                                        <i class="fab fa-google"></i>
+                                        <span>Google</span>
+                                    </button>
+                                    <button class="social-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                        <span>Facebook</span>
+                                    </button>
+                                </div>
+                                
+                                <div class="auth-redirect">
+                                    <p>Already have an account? <label for="signin-tab" class="switch-to-signin">Sign In</label></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Subscribe to Our Newsletter</h2>
+                <p>Get the latest travel deals, destination guides, and exclusive offers directly to your inbox.</p>
+                
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Company Info -->
+                <div class="footer-column">
+                    <h3>Wanderlust Travel</h3>
+                    <p>Creating unforgettable travel experiences since 2010. We're dedicated to making your journey seamless and memorable.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#auth-section">Account</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Travel Street, City, Country</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@wanderlust.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9am-6pm</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Wanderlust Travel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
